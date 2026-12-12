@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff"><title>電路實驗室 · 3D 電路模擬</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="mark.svg">
+</head>
+<body>
+<header>
+ <div class="brand"><img src="mark.svg" alt="">電路實驗室</div>
+ <div id="views" class="seg"><button class="on" data-view="3"><i>Box</i>3D 實驗台</button><button data-view="2"><i>Waypoints</i>電路圖</button></div>
+ <div class="actions"><button id="undo" title="復原 Ctrl+Z"><i>Undo2</i></button><button id="redo" title="重做 Ctrl+Y"><i>Redo2</i></button><span class="sep"></span><button id="files" title="儲存與開啟"><i>FolderOpen</i></button><button id="run" class="primary"><i>Pause</i>暫停模擬</button></div>
+</header>
+<div id="layout">
+ <aside id="library">
+  <div class="asidehead"><div class="row"><h2>器材庫</h2><button id="collapse" title="收合器材庫"><i>PanelLeftClose</i></button></div>
+   <label class="search"><i>Search</i><input id="find" type="search" autocomplete="off" placeholder="搜尋器材" aria-label="搜尋器材"><kbd>/</kbd></label>
+   <div id="categories"></div>
+  </div>
+  <div id="parts"></div>
+  <footer><span id="count"></span><button id="help"><i>CircleHelp</i>操作說明</button></footer>
+ </aside>
+ <main id="stage">
+  <canvas id="bench"></canvas><svg id="paper" xmlns="http://www.w3.org/2000/svg" hidden></svg>
+  <svg id="overlay" aria-hidden="true"></svg>
+  <div class="float tl">
+   <button id="expand" title="打開器材庫" class="card" hidden><i>PanelLeftOpen</i></button>
+   <button id="examples" class="card"><i>FlaskConical</i><span>小燈泡電路</span><i>ChevronDown</i></button>
+  </div>
+  <div class="float tr">
+   <div id="status"><em></em><span>準備中</span></div>
+   <button class="card" id="options" title="顯示設定"><i>SlidersHorizontal</i></button>
+  </div>
+  <div class="float card" id="tools">
+   <button data-tool="pointer" title="選取與移動 (V)" class="on"><i>MousePointer2</i></button>
+   <button data-tool="pan" title="平移 (H)"><i>Hand</i></button>
+   <button data-tool="orbit" title="旋轉視角 (O)"><i>Orbit</i></button>
+   <span class="sep"></span>
+   <button data-tool="wire" title="接線 (W)"><i>Cable</i>接線</button>
+   <button id="palette" title="導線種類與顏色"><b></b><i>ChevronDown</i></button>
+   <span class="sep"></span>
+   <button id="current" title="顯示電流方向 (F)"><i>Zap</i></button>
+  </div>
+  <div class="float card" id="zoom">
+   <button id="minus" title="縮小"><i>Minus</i></button><button id="level" title="重設視角">100%</button><button id="plus" title="放大"><i>Plus</i></button><span class="sep"></span><button id="fit" title="全部置中 (Home)"><i>Scan</i></button>
+  </div>
+  <div class="float" id="readout"></div>
+  <div class="float card" id="props" hidden></div>
+  <div class="float card" id="timer" hidden></div>
+  <div id="empty" hidden><i>Box</i>從器材庫加入第一件器材</div>
+  <div class="float" id="toast" hidden></div>
+  <div id="loading"><img src="mark.svg" alt="">載入實驗台…</div>
+ </main>
+</div>
+<div id="popup" class="card" hidden></div>
+<input type="file" id="import" hidden accept=".json">
+<dialog id="modal"></dialog>
+<script src="models.js"></script><script src="lib/spice.js"></script><script src="lib/app.js"></script>
+</body></html>
