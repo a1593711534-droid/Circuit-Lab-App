@@ -77,3 +77,10 @@ dialog::backdrop{background:#192c4938}dialog p{margin:14px 0;color:var(--muted);
 @media(pointer:coarse){#props .edit button,button[title]{min-height:38px}#props input[type=number]{font-size:16px}#props select{font-size:15px}#parts button{touch-action:pan-y}}
 #props.atLeft:not([hidden]) + #timer{left:50%;transform:translateX(-50%)}
 @media(max-width:850px){#props.atLeft:not([hidden]) + #timer{left:auto;transform:none;right:var(--g)}}
+
+#arrange{color:var(--blue);font-size:13px}
+#arrange svg.ico{width:16px}
+#props button[data-action=replace],#props button[data-action=reset],#props button[data-action=zero],#props button[data-action=field],#props button[data-action=restart]{margin-top:6px;background:var(--pale);color:var(--blue);width:100%}
+#props .trace{margin-bottom:6px}
+@media(max-width:760px){#arrange{font-size:0;gap:0}#examples span{max-width:116px}}
+@media(max-width:430px){#examples span{max-width:78px}.tl,.tr{gap:5px}#status{font-size:0;gap:0}}
