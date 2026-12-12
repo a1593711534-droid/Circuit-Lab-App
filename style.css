@@ -82,5 +82,26 @@ dialog::backdrop{background:#192c4938}dialog p{margin:14px 0;color:var(--muted);
 #arrange svg.ico{width:16px}
 #props button[data-action=replace],#props button[data-action=reset],#props button[data-action=zero],#props button[data-action=field],#props button[data-action=restart]{margin-top:6px;background:var(--pale);color:var(--blue);width:100%}
 #props .trace{margin-bottom:6px}
+#props h3{flex:1}
+#props button[data-action=focus]{color:var(--blue)}
+#props .stats b{white-space:nowrap}
+@media(max-width:1030px){#props .stats{font-size:12px;padding-inline:8px}}
+
+#popup[data-owner=examples]{width:min(466px,calc(100vw - 20px));padding:12px;max-height:min(78vh,690px)}
+#popup[data-owner=examples]>.row{border-bottom:1px solid var(--line);padding:0 0 9px}
+#popup[data-owner=examples]>.row button{color:var(--blue)}
+.topics{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px}
+#popup .topics strong{font-size:12px;color:#62738e;padding:12px 10px 5px;letter-spacing:.8px}
+.topics button{width:100%;display:flex;justify-content:flex-start;gap:5px;font-size:14px;font-weight:500;height:37px}
+.topics small{font-size:11px;font-weight:600;color:#087461;background:#e2f7ef;padding:1px 5px;border-radius:5px;margin-left:auto}
+@media(max-width:500px){.topics{grid-template-columns:1fr}}
+
+#props button[data-action=rewire]{width:100%;background:#fff1ec}
+#props select[data-key=mode]{max-width:155px}
+#props .stats small{display:block;font-size:11px;line-height:1.5;padding:4px 0}
+#props .seg button{padding-inline:4px}
+#props .stats .row{font-variant-numeric:tabular-nums}
+@media(pointer:coarse){#props .seg button{height:36px}}
+
 @media(max-width:760px){#arrange{font-size:0;gap:0}#examples span{max-width:116px}}
 @media(max-width:430px){#examples span{max-width:78px}.tl,.tr{gap:5px}#status{font-size:0;gap:0}}
