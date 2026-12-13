@@ -109,6 +109,26 @@ dialog::backdrop{background:#192c4938}dialog p{margin:14px 0;color:var(--muted);
 #props .stats .row{gap:4px;line-height:1.47}
 #props .stats b{text-align:right}
 #props .seg [data-key=heating]{font-size:12px;padding:0 2px;white-space:nowrap}
+#props .ends,.temps{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:12px;color:#54657c;margin-top:10px}
+#props .ends>div{min-width:0}
+#props .ends button{width:100%;justify-content:flex-start;gap:4px;padding:0 2px;font-size:12px;height:30px}
+#props .ends button .ico{width:14px;height:14px;color:var(--blue)}
+#props .ends strong{color:var(--blue);margin-right:2px}
+#props .ends select{display:block;width:100%;margin-top:4px;min-height:34px;padding-inline:0;font-size:13px}
+.temps{grid-template-columns:1fr 1.25fr 1fr;gap:2px;text-align:center}
+#props .temps b{display:block;text-align:center;font-size:12px}
+.thermalStrip{border-radius:3px;height:4px;margin-block:5px}
+#probe{left:50%;transform:translateX(-50%);bottom:calc(var(--g) + 64px);padding:4px 5px 4px 13px;gap:6px;max-width:96%;white-space:nowrap;font-size:13px;color:#51617b}
+#probe button{padding:0 7px}
+#voltage{font-size:16px;color:#132d4c;font-variant-numeric:tabular-nums}
+#probeLabel span{font-weight:600}
+#probeLabel span:first-child{color:#c72d25}
+#probeLabel span:last-child{color:#14273c}
+#stage.detail #readout:not(:empty),#stage.detail #status{background:#fffffff2;border-radius:9px;padding:5px 9px;box-shadow:var(--shadow)}
+@media(min-width:751px){#stage.flat #probe{bottom:auto;top:var(--g);left:56%}#stage:has(#probe:not([hidden])) #toast{bottom:calc(var(--g) + 120px)}}
+@media(min-width:751px) and (max-width:1130px){#stage.flat #probe{top:calc(var(--g) + 49px)}}
+@media(max-width:1070px) and (min-width:1031px){#readout{bottom:84px}}
+@media(max-width:750px){#stage:has(#probe:not([hidden])) #readout{display:none}#tools [data-tool=probe]{font-size:0;gap:0}#probe{max-width:calc(100% - 94px);left:12px;transform:none;flex-wrap:wrap;gap:2px}#probeLabel{font-size:12px}}
 #popup .topics button{height:auto;min-height:36px;white-space:normal;text-align:left;line-height:1.35}
 #popup .topics section{min-width:0}
 @media(min-width:750px){#popup:has(.topics){width:508px}}

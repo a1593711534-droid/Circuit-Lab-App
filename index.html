@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#ffffff"><title>電路實驗室 · 3D 電路模擬</title>
-<link rel="stylesheet" href="style.css?v=20261213-2">
+<link rel="stylesheet" href="style.css?v=20261213-3">
 <link rel="icon" href="mark.svg">
 </head>
 <body>
@@ -42,6 +42,12 @@
    <button id="palette" title="導線種類與顏色"><b></b><i>ChevronDown</i></button>
    <span class="sep"></span>
    <button id="current" title="顯示電流方向 (F)"><i>Zap</i></button>
+   <button data-tool="probe" title="量兩點電壓 (P)"><i>Activity</i>測壓</button>
+  </div>
+  <div class="float card" id="probe" hidden>
+   <span id="probeLabel"></span><b id="voltage"></b>
+   <button id="swapProbe" title="對調紅黑測點"><i>ArrowLeftRight</i></button>
+   <button id="closeProbe" title="結束測壓"><i>X</i></button>
   </div>
   <div class="float card" id="zoom">
    <button id="minus" title="縮小"><i>Minus</i></button><button id="level" title="重設視角">100%</button><button id="plus" title="放大"><i>Plus</i></button><span class="sep"></span><button id="fit" title="全部置中 (Home)"><i>Scan</i></button>
@@ -57,5 +63,5 @@
 <div id="popup" class="card" hidden></div>
 <input type="file" id="import" hidden accept=".json">
 <dialog id="modal"></dialog>
-<script src="models.js?v=20261213-2"></script><script src="lib/spice.js?v=20261213-2"></script><script src="lib/app.js?v=20261213-2"></script>
+<script src="models.js?v=20261213-3"></script><script src="lib/spice.js?v=20261213-3"></script><script src="lib/app.js?v=20261213-3"></script>
 </body></html>
