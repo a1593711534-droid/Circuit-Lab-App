@@ -132,3 +132,9 @@ dialog::backdrop{background:#192c4938}dialog p{margin:14px 0;color:var(--muted);
 #popup .topics button{height:auto;min-height:36px;white-space:normal;text-align:left;line-height:1.35}
 #popup .topics section{min-width:0}
 @media(min-width:750px){#popup:has(.topics){width:508px}}
+
+/* Keep experiment hints off the near edge where sliders and wire grips sit. */
+@media(min-width:1060px){#stage:not(.flat) #toast{top:calc(var(--g) + 3px);bottom:auto;font-size:12px;max-width:40%;text-align:center;white-space:normal}}
+#props .dimensions{font-variant-numeric:tabular-nums}
+#props .dimensions strong{color:#243950;font-size:13px}
+
